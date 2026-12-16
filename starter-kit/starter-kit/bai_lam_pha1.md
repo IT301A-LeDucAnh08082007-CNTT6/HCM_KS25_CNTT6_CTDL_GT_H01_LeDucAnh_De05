@@ -3,7 +3,7 @@
 - **Mã đề:** 05
 - **Họ tên:** Lê Đức Anh
 - **Lớp:** CNTT6
-- **Link repository:** 
+- **Link repository:** https://github.com/IT301A-LeDucAnh08082007-CNTT6/HCM_KS25_CNTT6_CTDL_GT_H01_LeDucAnh_De05
 - **Hệ điều hành (Windows/macOS):** Windows
 - **Phiên bản Python (gõ `python --version`):** python version 3.14
 
